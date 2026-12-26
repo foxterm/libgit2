@@ -9,7 +9,7 @@
 
 /* These declarations have moved. */
 #ifndef GIT_DEPRECATE_HARD
-# include "git2/credential_helpers.h"
+# include "credential_helpers.h"
 #endif
 
 #endif

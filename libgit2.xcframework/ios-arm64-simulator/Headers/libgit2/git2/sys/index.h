@@ -7,8 +7,8 @@
 #ifndef INCLUDE_sys_git_index_h__
 #define INCLUDE_sys_git_index_h__
 
-#include "git2/common.h"
-#include "git2/types.h"
+#include "../common.h"
+#include "../types.h"
 
 /**
  * @file git2/sys/index.h

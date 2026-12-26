@@ -7,7 +7,7 @@
 #ifndef INCLUDE_git_openssl_h__
 #define INCLUDE_git_openssl_h__
 
-#include "git2/common.h"
+#include "../common.h"
 
 /**
  * @file git2/sys/openssl.h

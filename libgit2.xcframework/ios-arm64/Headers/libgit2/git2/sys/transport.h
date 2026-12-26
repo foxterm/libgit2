@@ -8,13 +8,13 @@
 #ifndef INCLUDE_sys_git_transport_h
 #define INCLUDE_sys_git_transport_h
 
-#include "git2/net.h"
-#include "git2/oidarray.h"
-#include "git2/proxy.h"
-#include "git2/remote.h"
-#include "git2/strarray.h"
-#include "git2/transport.h"
-#include "git2/types.h"
+#include "../net.h"
+#include "../oidarray.h"
+#include "../proxy.h"
+#include "../remote.h"
+#include "../strarray.h"
+#include "../transport.h"
+#include "../types.h"
 
 /**
  * @file git2/sys/transport.h

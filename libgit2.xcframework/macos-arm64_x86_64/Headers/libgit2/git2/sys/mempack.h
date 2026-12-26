@@ -7,11 +7,11 @@
 #ifndef INCLUDE_sys_git_odb_mempack_h__
 #define INCLUDE_sys_git_odb_mempack_h__
 
-#include "git2/common.h"
-#include "git2/types.h"
-#include "git2/oid.h"
-#include "git2/odb.h"
-#include "git2/buffer.h"
+#include "../common.h"
+#include "../types.h"
+#include "../oid.h"
+#include "../odb.h"
+#include "../buffer.h"
 
 /**
  * @file git2/sys/mempack.h

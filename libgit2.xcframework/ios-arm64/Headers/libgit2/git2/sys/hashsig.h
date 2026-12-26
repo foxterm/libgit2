@@ -7,7 +7,7 @@
 #ifndef INCLUDE_sys_hashsig_h__
 #define INCLUDE_sys_hashsig_h__
 
-#include "git2/common.h"
+#include "../common.h"
 
 /**
  * @file git2/sys/hashsig.h

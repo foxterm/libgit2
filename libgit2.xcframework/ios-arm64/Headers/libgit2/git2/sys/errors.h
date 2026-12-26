@@ -8,7 +8,7 @@
 #ifndef INCLUDE_sys_git_errors_h__
 #define INCLUDE_sys_git_errors_h__
 
-#include "git2/common.h"
+#include "../common.h"
 
 /**
  * @file git2/sys/errors.h
